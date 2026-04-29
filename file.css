@@ -1,0 +1,7 @@
+nav .container-fluid ul li a{
+    transition: all 0.3s ease-in-out;
+} 
+
+nav .container-fluid ul li a:hover{
+    transform: scale(1.2);
+} 
